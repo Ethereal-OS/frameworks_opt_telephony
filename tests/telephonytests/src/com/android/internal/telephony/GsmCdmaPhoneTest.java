@@ -3123,6 +3123,7 @@ public class GsmCdmaPhoneTest extends TelephonyTest {
                 mTelephonyComponentFactory,
                 (c, p) -> mImsManager,
                 mFeatureFlags);
+    }
 
     @Test
     @SmallTest
